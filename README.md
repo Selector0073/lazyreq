@@ -1,12 +1,13 @@
 # LazyReq
 
-LazyReq is a lightweight and easy-to-use GUI application for making HTTP requests, offering a streamlined alternative to more complex tools like Postman. Built with Dear PyGui, it provides a simple interface for sending requests and viewing responses.
+LazyReq is a lightweight and easy-to-use GUI application for making simple HTTP requests, offering a streamlined alternative to more complex tools like Postman. Built with Dear PyGui, it provides a simple interface for sending requests and viewing responses.
 
 ## Table of Contents
 
 - [Features](#features)
 - [Usage](#usage)
 - [Configuration](#configuration)
+- [Note](#note)
 
 ## Features
 
@@ -17,8 +18,8 @@ LazyReq is a lightweight and easy-to-use GUI application for making HTTP request
 - **JSON Payload:** Input and format JSON payloads for request bodies.
 - **Authorization:** Supports Bearer token authorization.
 - **Response Display:** Displays the HTTP status, headers, and formatted JSON response.
-- **Save Output:** Option to save the request and response as a text or HTML file.
-- **Cross-Platform:** Compatible with Windows, Linux, and macOS.
+- **Save Output:** Option to save the response as a text or HTML file.
+- **Cross-Platform:** Compatible with Windows and Linux. And maybe MacOS
 
 ## Usage
 
@@ -50,3 +51,9 @@ LazyReq is a lightweight and easy-to-use GUI application for making HTTP request
     -   Displays the request time, status, and formatted JSON output.
     -   Options to save the output as a text or HTML file.
     -   A button to copy the JSON output to the clipboard.
+
+## Note
+
+    - If you don't want to write a request scheme (http/https) you can choose it from the drop-down menu or select None to enter it yourself.
+
+    - To enter JSON you don't need to write "{" and "}" at the end and beginning. This is done automatically.
