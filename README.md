@@ -2,6 +2,10 @@
 
 LazyReq is a lightweight and easy-to-use GUI application for making simple HTTP requests, offering a streamlined alternative to more complex tools like Postman. Built with Dear PyGui, it provides a simple interface for sending requests and viewing responses.
 
+![previw1](img/Знімок_20251220_095855.png)
+![previw2](img/Знімок_20251220_095933.png)
+![previw3](img/Знімок_20251220_095907.png)
+
 ## Table of Contents
 
 - [Features](#features)
